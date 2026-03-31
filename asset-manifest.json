@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/VSAAPP/static/css/main.bb5d36b3.css",
+    "main.js": "/VSAAPP/static/js/main.dc36da9e.js",
+    "index.html": "/VSAAPP/index.html",
+    "main.bb5d36b3.css.map": "/VSAAPP/static/css/main.bb5d36b3.css.map",
+    "main.dc36da9e.js.map": "/VSAAPP/static/js/main.dc36da9e.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.bb5d36b3.css",
+    "static/js/main.dc36da9e.js"
+  ]
+}
